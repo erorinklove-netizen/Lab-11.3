@@ -1,0 +1,6 @@
+﻿  Lab 11.3.cpp
+D:\education\Lab 11.3\Lab 11.3.cpp(160,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\education\Lab 11.3\Lab 11.3.cpp(180,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\education\Lab 11.3\Lab 11.3.cpp(206,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+D:\education\Lab 11.3\Lab 11.3.cpp(246,11): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Lab 11.3.vcxproj -> D:\education\Lab 11.3\x64\Debug\Lab 11.3.exe
